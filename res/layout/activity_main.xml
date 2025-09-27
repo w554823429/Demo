@@ -45,5 +45,13 @@
         android:layout_height="wrap_content"
         android:text="关闭" 
         android:onClick="close" 
-        android:visibility="gone" /> 
+        android:visibility="gone" />
+        
+     <Button 
+        android:layout_width="wrap_content"    
+        android:layout_height="wrap_content"
+        android:text="轮播图Demo" 
+        android:onClick="showBanner"
+        android:layout_gravity="center"
+        android:layout_margin="20dp" /> 
 </LinearLayout>
