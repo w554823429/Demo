@@ -50,6 +50,7 @@
         <activity android:name="com.example.demo.RouteActivity"></activity>
         <activity android:name="com.example.demo.NoHttpActivity"></activity>
         <activity android:name="com.example.demo.dem.NavigationResultActivity"></activity>
+        <activity android:name="com.example.demo.SmartWatchBannerActivity"></activity>
     </application>
 
 </manifest>

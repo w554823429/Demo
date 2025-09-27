@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
 	RemoteViews rv;
 	int i=1;
 	private Holder holder;
-	/** notification¹ÜÀíÀà */
+	/** notificationï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ */
 	private static NotificationManager manager;
 	
 	private ArcProgressBar arcProgressBar;
@@ -48,7 +48,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-      //´´½¨Ä¬ÈÏµÄImageLoaderÅäÖÃ²ÎÊı  
+      //ï¿½ï¿½ï¿½ï¿½Ä¬ï¿½Ïµï¿½ImageLoaderï¿½ï¿½ï¿½Ã²ï¿½ï¿½ï¿½  
         ImageLoaderConfiguration configuration = ImageLoaderConfiguration  
                 .createDefault(this);  
           
@@ -84,8 +84,8 @@ public class MainActivity extends Activity {
 //        animator.start();
         
         arcProgressBar = (ArcProgressBar) findViewById(R.id.arcProgressBar);
-        arcProgressBar.setArcText("²»ºÏ¸ñ");
-        arcProgressBar.setProgressDesc(50+"·Ö");
+        arcProgressBar.setArcText("ï¿½ï¿½ï¿½Ï¸ï¿½");
+        arcProgressBar.setProgressDesc(50+"ï¿½ï¿½");
         ValueAnimator valueAnimator =ValueAnimator.ofInt(0, 100);
         valueAnimator.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() {
             @Override
@@ -99,23 +99,23 @@ public class MainActivity extends Activity {
     }
     
     /**
-     * ÏàÆ¬°´Ïà¿òµÄ±ÈÀı¶¯Ì¬Ëõ·Å
+     * ï¿½ï¿½Æ¬ï¿½ï¿½ï¿½ï¿½ï¿½Ä±ï¿½ï¿½ï¿½ï¿½ï¿½Ì¬ï¿½ï¿½ï¿½ï¿½
      * @param context 
-     * @param ÒªËõ·ÅµÄÍ¼Æ¬
-     * @param width Ä£°å¿í¶È
-     * @param height Ä£°å¸ß¶È
+     * @param Òªï¿½ï¿½ï¿½Åµï¿½Í¼Æ¬
+     * @param width Ä£ï¿½ï¿½ï¿½ï¿½ï¿½
+     * @param height Ä£ï¿½ï¿½ß¶ï¿½
      * @return
      */
     public Bitmap upImageSize(Context context,Bitmap bmp, int width,int height) {
         if(bmp==null){
             return null;
         }
-//        // ¼ÆËã±ÈÀı
-//        float scaleX = (float)width / bmp.getWidth();// ¿íµÄ±ÈÀı
-//        float scaleY = (float)height / bmp.getHeight();// ¸ßµÄ±ÈÀı
+//        // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+//        float scaleX = (float)width / bmp.getWidth();// ï¿½ï¿½ï¿½Ä±ï¿½ï¿½ï¿½
+//        float scaleY = (float)height / bmp.getHeight();// ï¿½ßµÄ±ï¿½ï¿½ï¿½
         float scaleX = 2;
         float scaleY =	2;	
-        //ĞÂµÄ¿í¸ß
+        //ï¿½ÂµÄ¿ï¿½ï¿½ï¿½
         int newW = 0;
         int newH = 0;
         if(scaleX > scaleY){
@@ -132,30 +132,30 @@ public class MainActivity extends Activity {
 //    	Intent intent = new Intent(OfflineDownloadService.OfflineDownloadServiceAction);
 //    	intent.setPackage(getPackageName());  
 //    	startService(intent);
-    	// 1. ´´½¨Ò»¸ö NotificationCompat.Builder ¶ÔÏó£¬²¢¶ÔÆä½øĞĞÉèÖÃ
+    	// 1. ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ NotificationCompat.Builder ï¿½ï¿½ï¿½ó£¬²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
     	builder = new NotificationCompat.Builder(MainActivity.this)
-                .setSmallIcon(R.drawable.ic_launcher) // ÉèÖÃÍ¨ÖªµÄÍ¼±ê
-                .setTicker("ÂíÔÆ·¢À´Ò»ÌõÏûÏ¢"); // ÓÉÓÚÎÒÊÇÔÚ 5.0 ÒÔÉÏµÄ»ú×ÓÑİÊ¾£¬ËùÒÔ´Ë´¦ÎŞĞ§
-//                .setContentTitle("±ÕÃÅÑ§³µÌâ¿âÀëÏß°üÏÂÔØ") // ÉèÖÃ±êÌâµÄ±êÌâ
-//                .setContentText("ÏÂÔØÖĞ"); // ÉèÖÃµÄ±êÌâÄÚÈİ
+                .setSmallIcon(R.drawable.ic_launcher) // ï¿½ï¿½ï¿½ï¿½Í¨Öªï¿½ï¿½Í¼ï¿½ï¿½
+                .setTicker("ï¿½ï¿½ï¿½Æ·ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½ï¿½Ï¢"); // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 5.0 ï¿½ï¿½ï¿½ÏµÄ»ï¿½ï¿½ï¿½ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½ï¿½Ô´Ë´ï¿½ï¿½ï¿½Ğ§
+//                .setContentTitle("ï¿½ï¿½ï¿½ï¿½Ñ§ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ß°ï¿½ï¿½ï¿½ï¿½ï¿½") // ï¿½ï¿½ï¿½Ã±ï¿½ï¿½ï¿½Ä±ï¿½ï¿½ï¿½
+//                .setContentText("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"); // ï¿½ï¿½ï¿½ÃµÄ±ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 //        		.setProgress(100,5,false);
     	rv = new RemoteViews(getPackageName(), R.layout.offline_download_notification);
-    	// Í¨ÖªÖĞ°ó¶¨Ìø×ªµÄ Activity µÄ¾ßÌå²½Öè£º
-        //1) ´´½¨Ò»¸ö Intent ¶ÔÏó£¬ÉùÃ÷ÎÒÃÇÒªÌø×ªµ½µÄActivity
+    	// Í¨Öªï¿½Ğ°ï¿½ï¿½ï¿½×ªï¿½ï¿½ Activity ï¿½Ä¾ï¿½ï¿½å²½ï¿½è£º
+        //1) ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ Intent ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Òªï¿½ï¿½×ªï¿½ï¿½ï¿½ï¿½Activity
         Intent intent = new Intent(MainActivity.this, NoHttpActivity.class);
 
-        //2) ´´½¨Ò»¸ö PendingIntent ¶ÔÏó
+        //2) ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ PendingIntent ï¿½ï¿½ï¿½ï¿½
         PendingIntent pendingIntent = PendingIntent.getActivity(MainActivity.this,
                 1, intent, PendingIntent.FLAG_UPDATE_CURRENT);
-        //3) µ÷ÓÃ setContentIntent ·½·¨£¬½«Í¨ÖªÓë PendingIntent °ó¶¨ÆğÀ´
+        //3) ï¿½ï¿½ï¿½ï¿½ setContentIntent ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í¨Öªï¿½ï¿½ PendingIntent ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
         builder.setContentIntent(pendingIntent);
 
-        // 2. ´´½¨Ò»¸ö Notification ¶ÔÏó£¬²¢¶ÔÆä½øĞĞÉèÖÃ
-        // ×¢Òâ£ºµ± NotificationCompat.Builder ¶ÔÏóÉèÖÃÍê³ÉÖ®ºó²Å´´½¨£¬
-        // ·ñÔò»áµ¼ÖÂÖ®ºó NotificationCompat.Builder ¶ÔÏóµÄÉèÖÃÎŞĞ§
+        // 2. ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ Notification ï¿½ï¿½ï¿½ó£¬²ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+        // ×¢ï¿½â£ºï¿½ï¿½ NotificationCompat.Builder ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö®ï¿½ï¿½Å´ï¿½ï¿½ï¿½ï¿½ï¿½
+        // ï¿½ï¿½ï¿½ï¿½áµ¼ï¿½ï¿½Ö®ï¿½ï¿½ NotificationCompat.Builder ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ğ§
         Notification notification = builder.build();
-        notification.contentView = rv; // µ÷ÓÃ Notification ¶ÔÏóµÄ contentView ·½·¨À´´«Èë×Ô¶¨ÒåµÄ²¼¾Ö
-//        notification.defaults = Notification.DEFAULT_ALL; // ÉèÖÃÍ¨ÖªÕğ¶¯ºÍÉùÒôÎªÄ¬ÈÏ
+        notification.contentView = rv; // ï¿½ï¿½ï¿½ï¿½ Notification ï¿½ï¿½ï¿½ï¿½ï¿½ contentView ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô¶ï¿½ï¿½ï¿½Ä²ï¿½ï¿½ï¿½
+//        notification.defaults = Notification.DEFAULT_ALL; // ï¿½ï¿½ï¿½ï¿½Í¨Öªï¿½ğ¶¯ºï¿½ï¿½ï¿½ï¿½ï¿½ÎªÄ¬ï¿½ï¿½
         Message msg = new Message();
         holder = new Holder();
 		holder.count = i;
@@ -166,7 +166,7 @@ public class MainActivity extends Activity {
         
 
 
-        // 3. ´´½¨Ò»¸ö NotificationManager ¶ÔÏóÀ´»ñÈ¡Í¨Öª¹ÜÀíÆ÷
+        // 3. ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ NotificationManager ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È¡Í¨Öªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
         NotificationManager manager = (NotificationManager) getSystemService(NOTIFICATION_SERVICE);
     			
     			                 mNotificationManager = (NotificationManager) getSystemService(getApplicationContext().NOTIFICATION_SERVICE);
@@ -205,13 +205,13 @@ public class MainActivity extends Activity {
 	}
     
     public class Holder {
-		/** ºóÌ¨ÏÂÔØ½ø¶ÈÏÔÊ¾Í¨Öª */
+		/** ï¿½ï¿½Ì¨ï¿½ï¿½ï¿½Ø½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¾Í¨Öª */
 		Notification notification;
-		/** ÏÂÔØ½ø¶È */
+		/** ï¿½ï¿½ï¿½Ø½ï¿½ï¿½ï¿½ */
 		double count;
-		/** ÕıÔÚÏÂÔØµÄÏîµÄÃû³Æ */
+		/** ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Øµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ */
 		String title;
-		/** Ã¿¸öÍ¨Öª¶ÀÓĞµÄ±êÊ¶ºÅ£¬ÓÃÓÚÑ¡ÔñºÍÈ¡Ïû¶ÔÓ¦Í¨Öª */
+		/** Ã¿ï¿½ï¿½Í¨Öªï¿½ï¿½ï¿½ĞµÄ±ï¿½Ê¶ï¿½Å£ï¿½ï¿½ï¿½ï¿½ï¿½Ñ¡ï¿½ï¿½ï¿½È¡ï¿½ï¿½ï¿½ï¿½Ó¦Í¨Öª */
 		int flag;
 		@Override
 		public String toString() {
@@ -222,6 +222,14 @@ public class MainActivity extends Activity {
     
     public void close(View view){
     	mNotificationManager.cancel(0);
+    }
+    
+    /**
+     * å¯åŠ¨æ™ºèƒ½æ‰‹è¡¨Banneræ¼”ç¤º
+     */
+    public void startSmartWatchBanner(View view) {
+        Intent intent = new Intent(this, SmartWatchBannerActivity.class);
+        startActivity(intent);
     }
 
     @Override
